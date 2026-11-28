@@ -15,12 +15,10 @@ const App = () => {
 
       <main className="main-content">
 
-        {/* ── Pantalla 1: Registro ───────────────────── */}
         <Panel id="register" title="Registro">
           <RegisterForm />
         </Panel>
 
-        {/* ── Pantalla 2: Preguntas ──────────────────── */}
         <Panel id="survey" title="Preguntas">
 
           <QuestionCard
@@ -53,7 +51,6 @@ const App = () => {
 
         </Panel>
 
-        {/* ── Pantalla 3: Administración ─────────────── */}
         <Panel id="admin" title="Administración">
           <AdminQuestionForm />
         </Panel>
