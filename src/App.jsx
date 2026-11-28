@@ -13,6 +13,7 @@ const App = () => {
     <>
       <Header />
 
+
       <main className="main-content">
 
         <Panel id="register" title="Registro">

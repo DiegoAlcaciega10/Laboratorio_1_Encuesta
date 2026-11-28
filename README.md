@@ -36,6 +36,4 @@ src/
 
 ## Declaración de uso de IA
 
-Este proyecto fue desarrollado con asistencia de Antigravity (IA de Google DeepMind)
-para generar la estructura de componentes siguiendo las especificaciones del laboratorio.
-Todo el código fue revisado y validado por el estudiante.
+ Se utilizó Antigravity (IA de Google DeepMind) como herramienta de apoyo en la resolución de inconvenientes específicos durante el desarrollo de algunos componentes y para la definición de estilos visuales.
