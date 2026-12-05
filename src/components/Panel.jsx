@@ -1,7 +1,11 @@
-const Panel = ({ id, title, children }) => {
+import { useId } from 'react';
+
+const Panel = ({ title, children }) => {
+  const titleId = useId();
+
   return (
-    <section className="panel" aria-labelledby={`${id}-title`}>
-      <h2 id={`${id}-title`}>{title}</h2>
+    <section className="panel" aria-labelledby={titleId}>
+      <h2 id={titleId}>{title}</h2>
       {children}
     </section>
   );
