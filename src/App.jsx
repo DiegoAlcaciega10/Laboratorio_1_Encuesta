@@ -9,6 +9,10 @@ import AdminQuestionForm from './components/AdminQuestionForm';
 import questions from './data/questions';
 
 const App = () => {
+  const handleClear = () => {
+    console.log('Borrar mis respuestas');
+  };
+
   return (
     <>
       <Header />
@@ -49,6 +53,10 @@ const App = () => {
           >
             <TextAnswer questionId={questions[2].id} />
           </QuestionCard>
+
+          <button type="button" onClick={handleClear}>
+            Borrar mis respuestas
+          </button>
 
         </Panel>
 
